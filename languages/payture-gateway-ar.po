@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Payture 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: payture-gateway\n"
+
+#. Plugin Name of the plugin
+#: payture-gateway.php
+msgid "ZestCart Payture"
+msgstr "ZestCart Payture"
+
+#. Description of the plugin
+#: payture-gateway.php
+#: src/manifest-strings.php:11
+msgid "Take card payments in Russia with Payture, on Payture’s secure payment page."
+msgstr "استقبل مدفوعات البطاقات في روسيا عبر Payture، على صفحة الدفع الآمنة من Payture."
+
+#. Author of the plugin
+#: payture-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#. Author URI of the plugin
+#: payture-gateway.php
+msgid "https://zestcart.io"
+msgstr "https://zestcart.io"
+
+#: src/class-payture-gateway.php:42
+msgid "Bank card (Payture)"
+msgstr "بطاقة مصرفية (Payture)"
+
+#: src/class-payture-gateway.php:49
+msgid "Pay by bank card on Payture’s secure page."
+msgstr "ادفع بالبطاقة المصرفية على صفحة Payture الآمنة."
+
+#: src/class-payture-gateway.php:61
+msgid "Payture address"
+msgstr "عنوان Payture"
+
+#: src/class-payture-gateway.php:64
+msgid "The host Payture gave you, for example https://sandbox3.payture.com for tests or https://secure.payture.com for real payments."
+msgstr "المضيف الذي زوّدك به Payture، مثل https://sandbox3.payture.com للاختبار أو https://secure.payture.com للمدفوعات الحقيقية."
+
+#: src/class-payture-gateway.php:68
+msgid "Terminal key (Key)"
+msgstr "مفتاح الطرفية (Key)"
+
+#: src/class-payture-gateway.php:70
+msgid "The InPay terminal name Payture issued, for example Merchant."
+msgstr "اسم طرفية InPay الذي أصدره Payture، مثل Merchant."
+
+#: src/class-payture-gateway.php:74
+msgid "Terminal password"
+msgstr "كلمة مرور الطرفية"
+
+#: src/class-payture-gateway.php:75
+msgid "Needed for refunds from the order screen."
+msgstr "مطلوبة للاسترداد من شاشة الطلب."
+
+#: src/class-payture-gateway.php:115
+msgid "Enter the address as https://host, with nothing after the host name."
+msgstr "أدخل العنوان بالشكل https://host، دون أي شيء بعد اسم المضيف."
+
+#. translators: %s: order number.
+#: src/class-payture-gateway.php:129
+#, php-format
+msgid "Order %s"
+msgstr "الطلب %s"
+
+#: src/class-payture-gateway.php:159
+msgid "no session"
+msgstr "لا توجد جلسة"
+
+#. translators: %s: Payture order id.
+#: src/class-payture-gateway.php:169
+#, php-format
+msgid "Payture session opened for %s."
+msgstr "تم فتح جلسة Payture لـ %s."
+
+#: src/class-payture-gateway.php:217
+msgid "Refunds need the terminal password in the Payture settings and a Payture payment on the order."
+msgstr "يتطلب الاسترداد كلمة مرور الطرفية في إعدادات Payture ودفعًا عبر Payture في الطلب."
+
+#. translators: %s: Payture error code.
+#: src/class-payture-gateway.php:236
+#, php-format
+msgid "Payture refused the refund: %s"
+msgstr "رفض Payture الاسترداد: %s"
+
+#. translators: %s: Payture order id.
+#: src/class-payture-gateway.php:268
+#, php-format
+msgid "Payture order %s is charged, but the amount doesn’t match this order. It was not applied; check it in Payture."
+msgstr "Payture: الدفع %s لا يطابق هذا الطلب. لم يتم تطبيقه؛ تحقّق منه في لوحة تحكم Payture."
+
+#: src/class-payture-gateway.php:292
+msgid "Couldn’t reach Payture. Please try again."
+msgstr "تعذّر الاتصال بـ Payture. يُرجى المحاولة مرة أخرى."
+
+#. translators: %d: HTTP status.
+#: src/class-payture-gateway.php:301
+#, php-format
+msgid "Payture sent an unexpected answer (HTTP %d)."
+msgstr "أرسل Payture ردًا غير متوقع (HTTP %d)."
+
+#. translators: %s: technical reason.
+#: src/class-payture-gateway.php:330
+#, php-format
+msgid "Payture couldn’t start the payment: %s"
+msgstr "تعذّر على Payture بدء الدفع: %s"
+
+#: src/class-payture-gateway.php:331
+msgid "We couldn’t open the card payment page. You have not been charged. Please try again or choose another payment method."
+msgstr "تعذّر علينا فتح صفحة الدفع بالبطاقة. لم يتم خصم أي مبلغ منك. يُرجى المحاولة مرة أخرى أو اختيار طريقة دفع أخرى."
+
+#: src/manifest-strings.php:10
+msgid "Payture"
+msgstr "Payture"

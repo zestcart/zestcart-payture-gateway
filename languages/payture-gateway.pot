@@ -1,0 +1,128 @@
+# Copyright (C) 2026 ZestCart
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ZestCart Payture 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/payture-gateway\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08T19:05:00+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: payture-gateway\n"
+
+#. Plugin Name of the plugin
+#: payture-gateway.php
+msgid "ZestCart Payture"
+msgstr ""
+
+#. Description of the plugin
+#: payture-gateway.php
+#: src/manifest-strings.php:11
+msgid "Take card payments in Russia with Payture, on Payture’s secure payment page."
+msgstr ""
+
+#. Author of the plugin
+#: payture-gateway.php
+msgid "ZestCart"
+msgstr ""
+
+#. Author URI of the plugin
+#: payture-gateway.php
+msgid "https://zestcart.io"
+msgstr ""
+
+#: src/class-payture-gateway.php:42
+msgid "Bank card (Payture)"
+msgstr ""
+
+#: src/class-payture-gateway.php:49
+msgid "Pay by bank card on Payture’s secure page."
+msgstr ""
+
+#: src/class-payture-gateway.php:61
+msgid "Payture address"
+msgstr ""
+
+#: src/class-payture-gateway.php:64
+msgid "The host Payture gave you, for example https://sandbox3.payture.com for tests or https://secure.payture.com for real payments."
+msgstr ""
+
+#: src/class-payture-gateway.php:68
+msgid "Terminal key (Key)"
+msgstr ""
+
+#: src/class-payture-gateway.php:70
+msgid "The InPay terminal name Payture issued, for example Merchant."
+msgstr ""
+
+#: src/class-payture-gateway.php:74
+msgid "Terminal password"
+msgstr ""
+
+#: src/class-payture-gateway.php:75
+msgid "Needed for refunds from the order screen."
+msgstr ""
+
+#: src/class-payture-gateway.php:115
+msgid "Enter the address as https://host, with nothing after the host name."
+msgstr ""
+
+#. translators: %s: order number.
+#: src/class-payture-gateway.php:129
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#: src/class-payture-gateway.php:159
+msgid "no session"
+msgstr ""
+
+#. translators: %s: Payture order id.
+#: src/class-payture-gateway.php:169
+#, php-format
+msgid "Payture session opened for %s."
+msgstr ""
+
+#: src/class-payture-gateway.php:217
+msgid "Refunds need the terminal password in the Payture settings and a Payture payment on the order."
+msgstr ""
+
+#. translators: %s: Payture error code.
+#: src/class-payture-gateway.php:236
+#, php-format
+msgid "Payture refused the refund: %s"
+msgstr ""
+
+#. translators: %s: Payture order id.
+#: src/class-payture-gateway.php:268
+#, php-format
+msgid "Payture order %s is charged, but the amount doesn’t match this order. It was not applied; check it in Payture."
+msgstr ""
+
+#: src/class-payture-gateway.php:292
+msgid "Couldn’t reach Payture. Please try again."
+msgstr ""
+
+#. translators: %d: HTTP status.
+#: src/class-payture-gateway.php:301
+#, php-format
+msgid "Payture sent an unexpected answer (HTTP %d)."
+msgstr ""
+
+#. translators: %s: technical reason.
+#: src/class-payture-gateway.php:330
+#, php-format
+msgid "Payture couldn’t start the payment: %s"
+msgstr ""
+
+#: src/class-payture-gateway.php:331
+msgid "We couldn’t open the card payment page. You have not been charged. Please try again or choose another payment method."
+msgstr ""
+
+#: src/manifest-strings.php:10
+msgid "Payture"
+msgstr ""

@@ -1,0 +1,19 @@
+{
+	"manifest": 1,
+	"slug": "payture-gateway",
+	"name": "Payture",
+	"version": "1.0.0",
+	"description": "Take card payments in Russia with Payture, on Payture’s secure payment page.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "payture-gateway",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"payments"
+	]
+}

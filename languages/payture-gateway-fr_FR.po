@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Payture 1.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr_FR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: payture-gateway\n"
+
+#. Plugin Name of the plugin
+#: payture-gateway.php
+msgid "ZestCart Payture"
+msgstr "ZestCart Payture"
+
+#. Description of the plugin
+#: payture-gateway.php
+#: src/manifest-strings.php:11
+msgid "Take card payments in Russia with Payture, on Payture’s secure payment page."
+msgstr "Encaissez des paiements par carte en Russie avec Payture, sur la page de paiement sécurisée de Payture."
+
+#. Author of the plugin
+#: payture-gateway.php
+msgid "ZestCart"
+msgstr "ZestCart"
+
+#. Author URI of the plugin
+#: payture-gateway.php
+msgid "https://zestcart.io"
+msgstr "https://zestcart.io"
+
+#: src/class-payture-gateway.php:42
+msgid "Bank card (Payture)"
+msgstr "Carte bancaire (Payture)"
+
+#: src/class-payture-gateway.php:49
+msgid "Pay by bank card on Payture’s secure page."
+msgstr "Payez par carte bancaire sur la page sécurisée de Payture."
+
+#: src/class-payture-gateway.php:61
+msgid "Payture address"
+msgstr "Adresse Payture"
+
+#: src/class-payture-gateway.php:64
+msgid "The host Payture gave you, for example https://sandbox3.payture.com for tests or https://secure.payture.com for real payments."
+msgstr "L’hôte fourni par Payture, par exemple https://sandbox3.payture.com pour les tests ou https://secure.payture.com pour les paiements réels."
+
+#: src/class-payture-gateway.php:68
+msgid "Terminal key (Key)"
+msgstr "Clé du terminal (Key)"
+
+#: src/class-payture-gateway.php:70
+msgid "The InPay terminal name Payture issued, for example Merchant."
+msgstr "Le nom du terminal InPay attribué par Payture, par exemple Merchant."
+
+#: src/class-payture-gateway.php:74
+msgid "Terminal password"
+msgstr "Mot de passe du terminal"
+
+#: src/class-payture-gateway.php:75
+msgid "Needed for refunds from the order screen."
+msgstr "Nécessaire pour rembourser depuis l’écran de la commande."
+
+#: src/class-payture-gateway.php:115
+msgid "Enter the address as https://host, with nothing after the host name."
+msgstr "Saisissez l’adresse sous la forme https://hote, sans rien après le nom d’hôte."
+
+#. translators: %s: order number.
+#: src/class-payture-gateway.php:129
+#, php-format
+msgid "Order %s"
+msgstr "Commande %s"
+
+#: src/class-payture-gateway.php:159
+msgid "no session"
+msgstr "pas de session"
+
+#. translators: %s: Payture order id.
+#: src/class-payture-gateway.php:169
+#, php-format
+msgid "Payture session opened for %s."
+msgstr "Session Payture ouverte pour %s."
+
+#: src/class-payture-gateway.php:217
+msgid "Refunds need the terminal password in the Payture settings and a Payture payment on the order."
+msgstr "Les remboursements nécessitent le mot de passe du terminal dans les réglages Payture et un paiement Payture sur la commande."
+
+#. translators: %s: Payture error code.
+#: src/class-payture-gateway.php:236
+#, php-format
+msgid "Payture refused the refund: %s"
+msgstr "Payture a refusé le remboursement : %s"
+
+#. translators: %s: Payture order id.
+#: src/class-payture-gateway.php:268
+#, php-format
+msgid "Payture order %s is charged, but the amount doesn’t match this order. It was not applied; check it in Payture."
+msgstr "Payture : le paiement %s ne correspond pas à cette commande. Il n’a pas été appliqué ; vérifiez-le dans votre espace Payture."
+
+#: src/class-payture-gateway.php:292
+msgid "Couldn’t reach Payture. Please try again."
+msgstr "Impossible de joindre Payture. Veuillez réessayer."
+
+#. translators: %d: HTTP status.
+#: src/class-payture-gateway.php:301
+#, php-format
+msgid "Payture sent an unexpected answer (HTTP %d)."
+msgstr "Payture a renvoyé une réponse inattendue (HTTP %d)."
+
+#. translators: %s: technical reason.
+#: src/class-payture-gateway.php:330
+#, php-format
+msgid "Payture couldn’t start the payment: %s"
+msgstr "Payture n’a pas pu lancer le paiement : %s"
+
+#: src/class-payture-gateway.php:331
+msgid "We couldn’t open the card payment page. You have not been charged. Please try again or choose another payment method."
+msgstr "Nous n’avons pas pu ouvrir la page de paiement par carte. Aucun montant ne vous a été débité. Veuillez réessayer ou choisir un autre moyen de paiement."
+
+#: src/manifest-strings.php:10
+msgid "Payture"
+msgstr "Payture"
